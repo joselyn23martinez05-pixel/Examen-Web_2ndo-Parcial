@@ -1,4 +1,11 @@
-/* Estilos adicionales para hover */
+
+body {
+    background-image: url('img/fondo.jpg'); /* o 'https://example.com/imagen.jpg' */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
 .personaje-card {
     transition: transform 0.2s, box-shadow 0.2s;
     cursor: pointer;
