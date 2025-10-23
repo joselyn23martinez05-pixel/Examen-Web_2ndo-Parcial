@@ -1,0 +1,18 @@
+/* Estilos adicionales para hover */
+.personaje-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+.personaje-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.detalle-imagen {
+    max-width: 100%;
+    height: auto;
+}
+
+#personajes-grid .column {
+    flex: 0 0 33.333%;
+    max-width: 33.333%;
+}

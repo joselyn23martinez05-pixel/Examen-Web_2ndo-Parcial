@@ -1,12 +1,35 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Minimal Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selección de Personajes</title>
+    <!-- Enlace a Bulma CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Welcome</h1>
-    <p>Minimal HTML structure.</p>
+    <section class="section">
+        <div class="container">
+            <h1 class="title">Selección de Personajes</h1>
+            <div class="columns">
+                <!-- Columna del grid de personajes -->
+                <div class="column is-8">
+                    <div class="columns is-multiline" id="personajes-grid">
+                        <!-- Los personajes se generarán aquí con JavaScript -->
+                    </div>
+                </div>
+                <!-- Columna del detalle -->
+                <div class="column is-4">
+                    <div class="box" id="detalle-personaje">
+                        <p class="has-text-centered">Haz clic en un personaje para ver los detalles.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="scripts.js"></script>
 </body>
 </html>
